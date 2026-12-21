@@ -1,0 +1,15 @@
+bin/
+*.class
+.vscode/
+*.log
+.env
+.env.*
+!.env.example
+secrets.properties
+application-local.properties
+# Local database credentials
+config/db.properties
+config/*-local.properties
+
+# Oracle JDBC driver - download separately
+lib/*.jar
