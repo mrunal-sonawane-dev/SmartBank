@@ -33,16 +33,16 @@ SmartBank is a web-based banking application designed to demonstrate full-stack 
 ## 📸 Application Screenshots
 
 ### 1. Login Page
-![SmartBank Login](screenshots/login.png)
+![SmartBank Login](screenshots/loginpage.png)
 
 ### 2. Home Dashboard
-![SmartBank Dashboard](screenshots/dashboard.png)
+![SmartBank Dashboard](screenshots/dashboardpage.png)
 
 ### 3. Customer Profile
-![SmartBank Profile](screenshots/profile.png)
+![SmartBank Profile](screenshots/profilepage.png)
 
 ### 4. Money Transfer
-![SmartBank Transfer](screenshots/transfer.png)
+![SmartBank Transfer](screenshots/transferpage.png)
 
 ## 📂 Project Structure
 
